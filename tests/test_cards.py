@@ -213,5 +213,106 @@ class MainTests(unittest.TestCase):
                 ET.parse(os.path.join(out, name))
 
 
+class EdgeCaseTests(unittest.TestCase):
+    """Empty data, null/missing API fields, long names and colour fallbacks."""
+
+    def test_langs_card_without_repositories_shows_placeholder(self):
+        svg = cards.langs_card(user([]))
+        ET.fromstring(svg)
+        self.assertIn("No public code yet.", texts(svg))
+
+    def test_langs_card_with_repos_but_no_languages(self):
+        self.assertIn("No public code yet.", texts(cards.langs_card(user([repo(), repo()]))))
+
+    def test_langs_card_zero_byte_languages_do_not_divide_by_zero(self):
+        svg = cards.langs_card(user([repo(langs=[("Python", 0), ("Rust", 0)])]))
+        self.assertIn("No public code yet.", texts(svg))
+
+    def test_langs_card_only_skipped_languages_is_empty_state(self):
+        svg = cards.langs_card(user([repo(langs=[("Makefile", 100), ("Dockerfile", 5)])]))
+        self.assertIn("No public code yet.", texts(svg))
+
+    def test_langs_card_single_language_is_one_hundred_percent(self):
+        t = texts(cards.langs_card(user([repo(langs=[("Rust", 42)])])))
+        self.assertIn("100.0%", t)
+
+    def test_langs_card_tiny_share_rounds_but_stays_valid(self):
+        svg = cards.langs_card(user([repo(langs=[("Big", 1_000_000), ("Tiny", 1)])]))
+        ET.fromstring(svg)
+        self.assertIn("0.0%", texts(svg))
+
+    def test_langs_card_handles_exactly_six_languages(self):
+        langs = [(f"L{i}", 10 + i) for i in range(6)]
+        t = texts(cards.langs_card(user([repo(langs=langs)])))
+        self.assertEqual(len([x for x in t if re.fullmatch(r"L\d", x)]), 6)
+
+    def test_sixth_language_bar_uses_blue_fallback_for_none_fill(self):
+        svg = cards.langs_card(user([repo(langs=[(f"L{i}", 100 - i) for i in range(6)])]))
+        bars = re.findall(r'<rect x="[\d.]+" y="52" width="[\d.]+" height="14" fill="([^"]+)"', svg)
+        self.assertEqual(len(bars), 6)
+        self.assertEqual(bars[-1], cards.BLUE)
+        self.assertNotIn("none", bars)
+
+    def test_long_language_name_keeps_svg_well_formed(self):
+        name = "X" * 500
+        svg = cards.langs_card(user([repo(langs=[(name, 10)])]))
+        ET.fromstring(svg)
+        self.assertIn(name, texts(svg))
+
+    def test_unicode_language_name(self):
+        svg = cards.langs_card(user([repo(langs=[("Ünï-çødé ✓", 10)])]))
+        self.assertIn("Ünï-çødé ✓", texts(svg))
+
+    def test_stats_card_empty_account_shows_zeros(self):
+        t = texts(cards.stats_card(user([], total=0, contributions=0)))
+        self.assertEqual(t.count("0"), 3)
+
+    def test_stats_card_repo_with_null_default_branch(self):
+        r = {"stargazerCount": 0, "defaultBranchRef": None, "languages": {"edges": []}}
+        t = texts(cards.stats_card(user([r, repo(commits=4)])))
+        self.assertIn("4", t)
+
+    def test_stats_card_missing_history_counts_as_zero(self):
+        r = {"defaultBranchRef": {"target": {}}, "languages": {"edges": []}}
+        t = texts(cards.stats_card(user([r])))
+        self.assertEqual(t.count("0"), 2)  # commits + contributions
+
+    def test_stats_card_large_numbers_are_grouped(self):
+        t = texts(cards.stats_card(user([repo(commits=10**7)], contributions=1_000_000)))
+        self.assertIn("10,000,000", t)
+        self.assertIn("1,000,000", t)
+
+    def test_stats_card_missing_contribution_calendar_raises_keyerror(self):
+        u = user([])
+        del u["contributionsCollection"]["contributionCalendar"]
+        with self.assertRaises(KeyError):
+            cards.stats_card(u)
+
+    def test_langs_card_missing_languages_key_raises_keyerror(self):
+        with self.assertRaises(KeyError):
+            cards.langs_card(user([{"defaultBranchRef": None}]))
+
+    def test_frame_with_empty_title_is_valid(self):
+        ET.fromstring(cards.frame(100, 100, "", ""))
+
+    def test_frame_long_title_widens_banner_without_breaking_svg(self):
+        svg = cards.frame(400, 196, "T" * 200, "")
+        ET.fromstring(svg)
+        m = re.search(r'<rect x="18" y="14" width="([\d.]+)"', svg)
+        self.assertGreater(float(m.group(1)), 1000)
+
+    def test_fetch_user_null_is_returned_as_none(self):
+        resp = io.BytesIO(json.dumps({"data": {"user": None}}).encode())
+        resp.__enter__ = lambda s=resp: s
+        resp.__exit__ = lambda *a: False
+        with mock.patch.object(cards.urllib.request, "urlopen", return_value=resp):
+            self.assertIsNone(cards.fetch("ghost", "tok"))
+
+    def test_output_cards_are_identical_for_identical_input(self):
+        u = user([repo(commits=2, langs=[("Go", 5), ("C", 5)])], contributions=3)
+        self.assertEqual(cards.langs_card(u), cards.langs_card(u))
+        self.assertEqual(cards.stats_card(u), cards.stats_card(u))
+
+
 if __name__ == "__main__":
     unittest.main()
