@@ -31,7 +31,7 @@ query($login: String!) {
 
 MONO = "'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace"
 # Depolarda dil olarak görünse de profilde anlamsız olanlar (üretilmiş/derleme dosyaları).
-SKIP_LANGS = {"Makefile", "Shell", "Batchfile", "PowerShell", "Dockerfile", "NSIS", "M4", "Roff", "Fluent", "Jinja", "Procfile"}
+SKIP_LANGS = {"Makefile", "Batchfile", "PowerShell", "Dockerfile", "NSIS", "M4", "Roff", "Fluent", "Jinja", "Procfile"}
 
 
 def fetch(login, token):

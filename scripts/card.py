@@ -29,10 +29,10 @@ INTRO = ["Tools that let agents act on real machines,", "and tools that keep tho
 ROWS = [
     ("Agents", "desktop and terminal control for AI"),
     ("Security", "honeypots · attack maps · hardening"),
-    ("Stack", "Python · TypeScript · C++ · Rust"),
+    ("Stack", "Python · TypeScript · C++ · Rust · Bash"),
     ("OS", "Linux"),
 ]
-PROJECTS = "computer-use-linux · nexguard"
+PROJECTS = "computer-use-linux · nexguard · zen-browser-lite · mad68-linux"
 
 GLYPHS = {
     "M": ["#...#", "##.##", "#.#.#", "#.#.#", "#...#", "#...#", "#...#"],
@@ -149,10 +149,11 @@ ICONS = {
     "TYPESCRIPT": "fffffff fffffff fffffff fffffff fffffff fffffff fffffff fffffff fffffff fffffff fffffff fffff1f f001c07 f001807 ff1f0ff ff1f1ff ff1f0ff ff1f83f ff1fc0f ff1ff07 ff1ffc7 ff1ffc7 ff1f7c7 ff1f007 ff1f00f fffffff fffffff fffffff",
     "C++": "000f000 001f800 007fe00 01fff80 07fffe0 0fffff0 3fe07fc 3f801fc 3f000fc 3e0007c 3e0f0fc 3c1fbfc 3c3fffc 3c3ff34 3c3ff34 3c3fffc 3c1fbfc 3e0f0fc 3e0007c 3f000fc 3f801fc 3fe07fc 0fffff0 07fffe0 01fff80 007fe00 001f800 000f000",
     "RUST": "0016800 00dfb00 02fff40 03f9fc0 0fc63f0 0f000f0 3e0007c 1fffe38 7ffff1e 7ffff9e 25f0fa4 fdf0faf 71fff1e f1ffe0f f1fff0f 71f1f1e f1f0f9f 3ffcffc 7ffcffe 7ffc7fe 1c00038 3f801fc 0e40270 0fc03f0 03fffc0 02fff40 00dfb00 0016800",
+    "BASH": "000f000 0038c00 0060700 0180180 0700060 0c00038 100000c 2000004 200001e 200007e 20000fe 20003fe 2000ffe 2001ffe 2003ffe 2003bfe 20039fe 20031fe 20033fe 20031fe 20039be 300311c 1c03378 0603fe0 0183fc0 00e3f00 0033c00 000f800",
     "LINUX": "000f800 001fc00 003fc00 003fe00 002ee00 003fe00 003be00 0020e00 0031e00 003f700 0060700 00e0780 00c03c0 01c03e0 03c01e0 03801e0 03801f0 07800f0 07001f0 05803f0 08c02c0 1060008 2070408 2020404 2011c08 301fc30 1f19c40 01e0780",
     "GIT": "0006000 000f000 001f800 001fc00 000fe00 00c7f00 01e1f80 03f0fc0 07f0fe0 0ff07f0 1ff83f8 3ff91fc 7ff987e fff9c3f fff9c3f 7ff9c7e 3ff9ffc 1ff9ff8 0ff8ff0 07f0fe0 03f0fc0 01f9f80 00fff00 007fe00 003fc00 001f800 000f000 0006000",
 }
-STACK = ["PYTHON", "JAVASCRIPT", "TYPESCRIPT", "C++", "RUST", "LINUX", "GIT"]
+STACK = ["PYTHON", "JAVASCRIPT", "TYPESCRIPT", "C++", "RUST", "BASH", "LINUX", "GIT"]
 ICON = 28
 
 
