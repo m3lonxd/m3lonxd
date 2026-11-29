@@ -4,7 +4,7 @@
 
 # m3lon (`m3lonxd`)
 
-AI agents, LLM infrastructure, and Linux cybersecurity. Building open-source tools that let agents act safely on real machines and keep self-hosted servers hardened. · [GitHub](https://github.com/m3lonxd) · [X (@m3lonxdx)](https://x.com/m3lonxdx)
+AI agents, LLM infrastructure, and Linux cybersecurity. Building open-source tools that let agents act safely on real machines and keep self-hosted servers hardened. · [GitHub](https://github.com/m3lonxd) · [YouTube (@m3lonxd)](https://www.youtube.com/@m3lonxd) · [X (@m3lonxdx)](https://x.com/m3lonxdx) · [Kick](https://kick.com/m3lonxd)
 
 ### Projects
 
