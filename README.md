@@ -1,12 +1,23 @@
 <p align="center">
-  <img src="assets/card.svg" alt="m3lon — AI agents and cyber security. Tools that let agents act on real machines, and tools that keep those machines safe." width="100%">
+  <img src="assets/card.svg" alt="m3lonxd (m3lon) — AI agents, LLM infrastructure, and Linux cybersecurity on GitHub" width="100%">
 </p>
 
-### Currently
+# m3lon (`m3lonxd`)
 
-- <img src="https://raw.githubusercontent.com/m3lonxd/zen-browser-lite/main/docs/assets/zen-logo.svg" width="14" alt=""> **[Zen Browser Lite](https://github.com/m3lonxd/zen-browser-lite)** — unofficial low-memory setup of the official Zen Browser: 60% less RAM once background tabs go idle, measured on real sites. No fork, no rebuild. · [site](https://zenbrowserlite.vercel.app)
+AI agents, LLM infrastructure, and Linux cybersecurity. Building open-source tools that let agents act safely on real machines and keep self-hosted servers hardened. · [GitHub](https://github.com/m3lonxd) · [X (@m3lonxdx)](https://x.com/m3lonxdx)
+
+### Projects
+
 - <img src="https://raw.githubusercontent.com/m3lonxd/computer-use-linux/master/site/assets/logo.png" width="14" alt=""> **[Computer Use Linux](https://github.com/m3lonxd/computer-use-linux)** — lets an AI agent see and drive a real desktop and the terminals already open on it, with the same commands on Linux, Windows and macOS. · [site](https://computeruselinux.vercel.app)
-- **[NexGuard](https://github.com/m3lonxd/nexguard)** — local security panel for one Linux server: OPSEC audit, DDoS watch, live attack map, SSH honeypot. · [site](https://nexguard.duckdns.org)
+- **[Colab LLM Launcher](https://github.com/m3lonxd/colab-llm-launcher)** — multi-model & multi-GPU Google Colab LLM launcher (`GLM-5.3-Flash`, `MiniMax-M3.1-Flash`, `Hy4-Flash`, `Ling-3.2`) via Project Maya on A100/G4/L4 with OpenAI-compatible API & SSH tunnel.
+- **[NexGuard](https://github.com/m3lonxd/nexguard)** — local security panel for one Linux server: OPSEC audit, DDoS watch, 3D live attack map, SSH/TCP honeypot. · [site](https://nexguard.duckdns.org)
+- **[MAD68 HE Studio](https://github.com/m3lonxd/mad68-linux)** — native Rust + `egui` driver & configurator for MADLIONS MAD68/MAD60 HE Hall-Effect magnetic keyboards on Linux, Windows and macOS. · [releases](https://github.com/m3lonxd/mad68-linux/releases)
+- <img src="https://raw.githubusercontent.com/m3lonxd/zen-browser-lite/main/docs/assets/zen-logo.svg" width="14" alt=""> **[Zen Browser Lite](https://github.com/m3lonxd/zen-browser-lite)** — unofficial low-memory setup of the official Zen Browser: 60% less RAM once background tabs go idle, measured on real sites. No fork, no rebuild. · [site](https://zenbrowserlite.vercel.app)
+
+### Open Source Contributions
+
+- **Merged:** [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) (9 PRs) · [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter) (4 PRs) · [Sagargupta16/awesome-mcp-servers#607](https://github.com/Sagargupta16/awesome-mcp-servers/pull/607) · [yuefdev/ssd-sentinel#3](https://github.com/yuefdev/ssd-sentinel/pull/3)
+- **Active Flagship AI PRs:** [ollama/ollama#20000](https://github.com/ollama/ollama/pull/20000) · [vllm-project/vllm#70605](https://github.com/vllm-project/vllm/pull/70605) · [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+author%3Am3lonxd) · [BerriAI/litellm#55053](https://github.com/BerriAI/litellm/pull/55053) · [agno-agi/agno#12037](https://github.com/agno-agi/agno/pull/12037) · [huggingface/smolagents#3343](https://github.com/huggingface/smolagents/pull/3343) · [langfuse/langfuse-js#1116](https://github.com/langfuse/langfuse-js/pull/1116)
 
 ### Stack
 
