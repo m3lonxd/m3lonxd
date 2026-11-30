@@ -32,7 +32,7 @@ ROWS = [
     ("Stack", "Python · TypeScript · C++ · Rust · Bash"),
     ("OS", "Linux"),
 ]
-PROJECTS = "computer-use-linux · nexguard · zen-browser-lite · mad68-linux"
+PROJECTS = "computer-use-linux · nexguard · colab-llm-launcher · zen-browser-lite"
 
 GLYPHS = {
     "M": ["#...#", "##.##", "#.#.#", "#.#.#", "#...#", "#...#", "#...#"],

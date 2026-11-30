@@ -8,7 +8,6 @@
 | --- | --- | --- |
 | [**Computer Use Linux**](https://github.com/m3lonxd/computer-use-linux) · [site](https://computeruselinux.vercel.app) | Cross-platform desktop & live terminal control for AI agents on Linux, Windows, and macOS (MCP, CLI, HTTP) | Python |
 | [**NexGuard**](https://github.com/m3lonxd/nexguard) · [site](https://nexguard.duckdns.org) | Self-hosted Linux server security panel & local SIEM with OPSEC audit, DDoS watch, 3D attack map, and honeypot | Python |
-| [**MAD68 HE Studio**](https://github.com/m3lonxd/mad68-linux) · [releases](https://github.com/m3lonxd/mad68-linux/releases) | Native Rust + `egui` driver and configurator for MADLIONS Hall-Effect keyboards on Linux, Windows, and macOS | Rust |
 | [**Colab LLM Launcher**](https://github.com/m3lonxd/colab-llm-launcher) | Multi-model, multi-GPU Google Colab LLM launcher with OpenAI-compatible API and SSH tunnel | Shell |
 | [**Zen Browser Lite**](https://github.com/m3lonxd/zen-browser-lite) · [site](https://zenbrowserlite.vercel.app) | Unofficial low-memory Zen Browser setup (-60% RAM on idle tabs), SHA-256 verified with no fork or rebuild | Python |
 
