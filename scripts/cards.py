@@ -113,7 +113,7 @@ def stats_card(user):
         for n in repos["nodes"]
     )
     rows = [
-        ("PUBLIC REPOSITORIES", repos["totalCount"]),
+        ("ORIGINAL REPOS", repos["totalCount"]),
         ("COMMITS ACROSS REPOS", commits),
         ("CONTRIBUTIONS, LAST YEAR", cc["contributionCalendar"]["totalContributions"]),
     ]

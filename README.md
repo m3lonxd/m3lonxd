@@ -13,8 +13,13 @@
 
 ### Open Source
 
-- **Merged (19 PRs):** [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) (10) · [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter) (4) · [kubescape/kubescape#5920](https://github.com/kubescape/kubescape/pull/5920) · [TensorBlock/awesome-mcp-servers#7303](https://github.com/TensorBlock/awesome-mcp-servers/pull/7303) · [mcpHQ/awesome-mcp-servers#1119](https://github.com/mcpHQ/awesome-mcp-servers/pull/1119) · [Sagargupta16/awesome-mcp-servers#607](https://github.com/Sagargupta16/awesome-mcp-servers/pull/607) · [yuefdev/ssd-sentinel#3](https://github.com/yuefdev/ssd-sentinel/pull/3)
-- **Open PRs:** [All open PRs](https://github.com/search?q=is%3Apr+author%3Am3lonxd+-user%3Am3lonxd+is%3Aopen&type=pullrequests) across [vLLM](https://github.com/vllm-project/vllm), [Ollama](https://github.com/ollama/ollama), [Ray](https://github.com/ray-project/ray), [LangChain.js](https://github.com/langchain-ai/langchainjs), [Nuclei](https://github.com/projectdiscovery/nuclei), [Tailscale](https://github.com/tailscale/tailscale), [mitmproxy](https://github.com/mitmproxy/mitmproxy), [Promptfoo](https://github.com/promptfoo/promptfoo), [LiteLLM](https://github.com/BerriAI/litellm), [CrewAI](https://github.com/crewAIInc/crewAI), and [Graphify](https://github.com/Graphify-Labs/graphify)
+Selected merged contributions ([all merged PRs](https://github.com/search?q=is%3Apr+author%3Am3lonxd+-user%3Am3lonxd+is%3Amerged&type=pullrequests)):
+
+- [**comet-ml/opik#9876**](https://github.com/comet-ml/opik/pull/9876) — TypeScript SDK `IsJson` metric fix for non-string outputs
+- [**kubescape/kubescape#5920**](https://github.com/kubescape/kubescape/pull/5920) — Release `scanResultStore` mutex before marshaling in MCP server
+- [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+author%3Am3lonxd+is%3Amerged) — PyO3/Python bindings, CLI, profiler, and parser bug fixes
+- [**HarnessRouter/harnessrouter**](https://github.com/HarnessRouter/harnessrouter/pulls?q=is%3Apr+author%3Am3lonxd+is%3Amerged) — Schema validation, RE2 regex compatibility, and plugin write fixes
+- [**yuefdev/ssd-sentinel#3**](https://github.com/yuefdev/ssd-sentinel/pull/3) — Dependency security fix for `RUSTSEC-2026-0594`
 
 ### Stack
 

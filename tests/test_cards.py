@@ -101,7 +101,7 @@ class StatsCardTests(unittest.TestCase):
 
     def test_labels_present(self):
         t = texts(cards.stats_card(user([])))
-        for label in ("PUBLIC REPOSITORIES", "COMMITS ACROSS REPOS", "CONTRIBUTIONS, LAST YEAR"):
+        for label in ("ORIGINAL REPOS", "COMMITS ACROSS REPOS", "CONTRIBUTIONS, LAST YEAR"):
             self.assertIn(label, t)
 
     def test_commits_summed_over_all_repos(self):
